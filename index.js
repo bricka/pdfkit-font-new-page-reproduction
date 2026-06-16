@@ -11,6 +11,6 @@ doc.text('Text on first page');
 
 doc.addPage();
 
-doc.text('Text on second page');
+doc.text('Text on second page: should be bold');
 
 doc.end();
